@@ -1,0 +1,11 @@
+id,question,option_a,option_b,option_c,option_d,correct_option,explanation
+1,"Which of the following is NOT a characteristic of a Data Warehouse?","Subject-Oriented","Integrated","Volatile","Time-Variant","Volatile","Data Warehouses are Non-Volatile; data is not updated in real-time."
+2,"What does ETL stand for?","Extract Transform Load","Extract Transfer Load","Export Transform Load","Extract Transform Link","Extract Transform Load","The standard process for moving data into a warehouse."
+3,"In a Star Schema, the central table is called:","Dimension Table","Fact Table","Star Table","Core Table","Fact Table","Fact tables store quantitative data."
+4,"Which operation decreases the level of detail (Aggregation)?","Drill-down","Roll-up","Slice","Dice","Roll-up","Roll-up summarizes data to a higher level."
+5,"Which schema normalizes dimension tables?","Star","Snowflake","Galaxy","Constellation","Snowflake","Snowflake normalizes dimensions to reduce redundancy."
+6,"WEKA attribute type for categorical data is:","NUMERIC","STRING","NOMINAL","DATE","NOMINAL","Nominal attributes have a defined set of values."
+7,"ACID properties apply to:","OLAP","OLTP","Data Marts","Data Mining","OLTP","Transactional systems require ACID for integrity."
+8,"Which is faster for queries involving few joins?","Star Schema","Snowflake Schema","Normalized Schema","3NF Schema","Star Schema","Denormalization reduces join complexity."
+9,"'Slice' operation performs selection on how many dimensions?","One","Two","Three","All","One","Slice selects a single dimension value."
+10,"Data cleaning happens during which stage?","Extract","Transform","Load","Reporting","Transform","Cleaning is part of the transformation logic."
